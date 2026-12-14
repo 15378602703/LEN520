@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>天下动漫</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #0b0d12;
+      color: #f5f6fa;
+      font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+    }
+    main { width: min(560px, 92vw); padding: 36px 0; }
+    h1 { font-size: 30px; margin: 0 0 10px; }
+    p { color: #9aa0ae; line-height: 1.7; font-size: 14px; }
+    .card {
+      margin-top: 22px;
+      padding: 20px;
+      border: 1px solid #262b36;
+      border-radius: 16px;
+      background: #12151d;
+    }
+    a.button {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 10px;
+      background: #7c5cff;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    code {
+      display: block;
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #0b0d12;
+      color: #c9ccd6;
+      font-size: 12px;
+      word-break: break-all;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>天下动漫</h1>
+  <p>Flutter 动漫客户端。安装 APK 后，在「我的 → 远程源配置」里填入本页的 config.json 地址，即可远程更新源域名和接收版本更新提示。</p>
+  <div class="card">
+    <a class="button" href="https://github.com/15378602703/tianxia-anime/releases/latest">下载最新 APK</a>
+    <p>把上面的 <code>15378602703</code> 换成你的 GitHub 用户名。</p>
+  </div>
+  <div class="card">
+    <strong>配置文件地址</strong>
+    <code>https://15378602703.github.io/tianxia-anime/config.json</code>
+    <p>把这个地址填进 App 的「我的 → 远程源配置」，保存并拉取。</p>
+  </div>
+</main>
+</body>
+</html>
