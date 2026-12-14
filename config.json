@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "age": {
+      "name": "嘀哩哩 (AGE)",
+      "bases": [
+        "https://www.agedm.io",
+        "https://www.agedm.tv"
+      ]
+    },
+    "yhdm": {
+      "name": "樱花 (YHDM)",
+      "bases": [
+        "https://www.yinhuadm.xyz",
+        "https://www.yinhuadm.cc"
+      ],
+      "playerBase": "https://player.mcue.cc/yinhua/"
+    },
+    "jisu": {
+      "name": "急速 (极速追剧)",
+      "bases": [
+        "https://jisuzhuiju.com"
+      ]
+    },
+    "k4vm": {
+      "name": "超清 (4K影视)",
+      "bases": [
+        "https://www.4kvms.com",
+        "https://www.4kvms.org",
+        "https://www.4kvm.top",
+        "https://www.4kvm.org"
+      ]
+    }
+  },
+  "update": {
+    "versionCode": 4,
+    "versionName": "1.3.0",
+    "apkUrl": "https://github.com/15378602703/LEN520/releases/latest/download/tianxia-anime.apk",
+    "notes": "当前是 1.3.0。以后发新版时把 versionCode 改成大于已安装版本的数字（例如 5），上传新 APK 到 Release，并在 App 的“我的 → 远程源配置”里填本文件地址。"
+  }
+}
