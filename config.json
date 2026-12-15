@@ -39,12 +39,48 @@
         "https://www.haoguoman8.com"
       ],
       "imageReferer": "https://www.haoguoman8.com/"
+    },
+    "labimanhua": {
+      "name": "蜡笔漫画",
+      "bases": [
+        "https://m.labimanhua.com",
+        "https://www.labimanhua.com"
+      ],
+      "imageReferer": "https://www.labimanhua.com/"
+    },
+    "guazi": {
+      "name": "瓜子漫画",
+      "bases": [
+        "https://www.guazimanhua.com"
+      ],
+      "imageReferer": "https://www.guazimanhua.com/"
+    },
+    "s311": {
+      "name": "311漫画",
+      "bases": [
+        "https://www.311s.com"
+      ],
+      "imageReferer": "https://www.311s.com/"
+    },
+    "dingmanhua": {
+      "name": "顶漫画",
+      "bases": [
+        "https://www.dingmanhua.com"
+      ],
+      "imageReferer": "https://www.dingmanhua.com/"
+    },
+    "biqu": {
+      "name": "笔趣阁漫画",
+      "bases": [
+        "https://www.biqumh.com"
+      ],
+      "imageReferer": "https://www.biqumh.com/"
     }
   },
   "update": {
-    "versionCode": 6,
-    "versionName": "1.4.0",
-    "apkUrl": "https://github.com/15378602703/LEN520/releases/download/v1.4.0/tianxia-anime.apk",
-    "notes": "1.4.0：新增好国漫漫画频道，支持分类、搜索、收藏、阅读记录和原生下拉式阅读器；底部导航调整为首页/动漫分类/漫画/收藏/个人；远程配置与更新地址收进设置。"
+    "versionCode": 7,
+    "versionName": "1.5.0",
+    "apkUrl": "https://github.com/15378602703/LEN520/releases/download/v1.5.0/tianxia-anime.apk",
+    "notes": "1.5.0：漫画源扩到 6 个（好国漫/蜡笔/瓜子/311/顶漫画/笔趣阁），App 内可切换漫画源；原生图片源直接阅读，CMS 源继续用 WebView 解析；动漫/漫画/收藏/设置保持不变。"
   }
 }
